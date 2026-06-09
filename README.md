@@ -14,6 +14,7 @@ A Python automation project using PyAutoGUI.
 
 * Python
 * PyAutoGUI
+* Time
 
 ## Installation
 
